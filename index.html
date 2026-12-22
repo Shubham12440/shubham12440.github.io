@@ -3,199 +3,867 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shubham Sharma — RPA &amp; Intelligent Process Automation Freelancer</title>
-  <meta name="description" content="Freelance RPA Lead & Intelligent Process Automation specialist. Automation Anywhere A360 Master, UiPath, Power Automate, Python, SQL, OCR, and AI ticket triage." />
+  <title>Shubham Sharma — Independent RPA &amp; AI Automation Architect</title>
+  <meta name="description" content="Best-in-class freelance RPA & Intelligent Process Automation portfolio. Automation Anywhere A360 Master, UiPath RE Framework, Power Automate, Python, SQL, OCR, and AI ticket triage." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #0b0f17;
-      --surface: #121826;
-      --surface-2: #182133;
-      --text: #e6edf7;
-      --muted: #9aa7bd;
-      --accent: #38bdf8;
-      --accent-2: #34d399;
-      --border: rgba(255, 255, 255, 0.09);
-      --max: 980px;
+      --bg: #050811;
+      --surface: rgba(15, 23, 42, 0.72);
+      --surface-elevated: rgba(23, 35, 61, 0.85);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --dim: #64748b;
+      --cyan: #38bdf8;
+      --indigo: #818cf8;
+      --emerald: #34d399;
+      --border: rgba(148, 163, 184, 0.14);
+      --border-strong: rgba(56, 189, 248, 0.45);
+      --max: 1160px;
+      --radius: 20px;
+      --mouse-x: 50%;
+      --mouse-y: 20%;
     }
+
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.65;
+      overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
     }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
+
+    /* Cursor spotlight + subtle architectural grid */
+    .spotlight {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background:
+        radial-gradient(680px circle at var(--mouse-x) var(--mouse-y), rgba(56, 189, 248, 0.14), transparent 55%),
+        radial-gradient(620px circle at 85% 12%, rgba(129, 140, 248, 0.14), transparent 60%),
+        radial-gradient(500px circle at 15% 88%, rgba(52, 211, 153, 0.08), transparent 60%);
+    }
+
+    .grid-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      pointer-events: none;
+      background-image:
+        linear-gradient(to right, rgba(148, 163, 184, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.045) 1px, transparent 1px);
+      background-size: 56px 56px;
+      mask-image: radial-gradient(ellipse 80% 70% at 50% 15%, #000 35%, transparent 100%);
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; }
+    .mono { font-family: "JetBrains Mono", monospace; }
     .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
-    header {
-      padding: 64px 0 40px;
+
+    /* Navbar */
+    header.nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      background: rgba(5, 8, 17, 0.76);
       border-bottom: 1px solid var(--border);
     }
-    .badge {
-      display: inline-block;
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      color: var(--accent-2);
-      background: rgba(52, 211, 153, 0.12);
-      border: 1px solid rgba(52, 211, 153, 0.28);
-      padding: 4px 10px;
-      border-radius: 999px;
-      margin-bottom: 18px;
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      gap: 16px;
     }
-    h1 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; margin-bottom: 14px; }
-    .subtitle { color: var(--muted); font-size: 1.1rem; max-width: 720px; margin-bottom: 24px; }
-    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 700;
+      font-size: 1.08rem;
+      letter-spacing: -0.02em;
+    }
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.2), rgba(129, 140, 248, 0.25));
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      color: var(--cyan);
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .nav-links a:hover { color: var(--text); }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+
     .btn {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      padding: 11px 18px;
-      border-radius: 8px;
+      justify-content: center;
+      gap: 9px;
+      padding: 12px 20px;
+      border-radius: 12px;
       font-weight: 600;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       border: 1px solid var(--border);
-      background: var(--surface-2);
+      background: var(--surface);
       color: var(--text);
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+    }
+    .btn:hover {
+      transform: translateY(-2px);
+      border-color: var(--border-strong);
+      background: var(--surface-elevated);
     }
     .btn.primary {
-      background: var(--accent);
-      color: #06101a;
-      border-color: transparent;
+      background: linear-gradient(135deg, var(--cyan), var(--indigo));
+      color: #040711;
+      border: none;
+      font-weight: 700;
+      box-shadow: 0 12px 32px rgba(56, 189, 248, 0.24);
     }
-    section { padding: 44px 0; border-bottom: 1px solid var(--border); }
-    h2 { font-size: 1.35rem; margin-bottom: 18px; }
-    .grid {
+    .btn.primary:hover { box-shadow: 0 16px 40px rgba(56, 189, 248, 0.36); }
+    .btn.sm { padding: 9px 15px; font-size: 0.86rem; border-radius: 10px; }
+
+    .burger {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 1.2rem;
+    }
+
+    /* Hero */
+    .hero { padding: 84px 0 60px; }
+    .hero-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 16px;
+      grid-template-columns: 1.22fr 0.88fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--emerald);
+      background: rgba(52, 211, 153, 0.1);
+      border: 1px solid rgba(52, 211, 153, 0.3);
+      margin-bottom: 22px;
+    }
+    .dot-live {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--emerald);
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.7); }
+      70% { box-shadow: 0 0 0 9px rgba(52, 211, 153, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0); }
+    }
+    h1, h2, h3 { font-family: "Space Grotesk", sans-serif; letter-spacing: -0.03em; }
+    h1 {
+      font-size: clamp(2.55rem, 5.2vw, 4.15rem);
+      line-height: 1.04;
+      margin-bottom: 20px;
+    }
+    .gradient-text {
+      background: linear-gradient(135deg, #38bdf8 0%, #818cf8 55%, #34d399 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-copy {
+      font-size: 1.1rem;
+      color: var(--muted);
+      max-width: 580px;
+      margin-bottom: 30px;
+    }
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+    .trust-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      font-size: 0.85rem;
+      color: var(--dim);
+    }
+    .trust-strip span strong { color: var(--text); font-weight: 600; }
+
+    /* Terminal / Architecture Card */
+    .console-card {
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0.92), rgba(9, 13, 24, 0.95));
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.55);
+      overflow: hidden;
+    }
+    .console-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 13px 18px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.02);
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    .lights { display: flex; gap: 7px; }
+    .lights i { width: 10px; height: 10px; border-radius: 50%; display: block; }
+    .lights i:nth-child(1) { background: #fb7185; }
+    .lights i:nth-child(2) { background: #fbbf24; }
+    .lights i:nth-child(3) { background: #34d399; }
+    .console-body { padding: 22px; }
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .kpi {
+      padding: 14px 12px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      text-align: center;
+    }
+    .kpi strong { display: block; font-size: 1.35rem; color: var(--text); }
+    .kpi small { font-size: 0.74rem; color: var(--muted); }
+    .pipeline {
+      display: grid;
+      gap: 10px;
+      font-size: 0.85rem;
+    }
+    .pipe-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 11px 14px;
+      border-radius: 12px;
+      background: rgba(56, 189, 248, 0.05);
+      border: 1px solid rgba(56, 189, 248, 0.16);
+    }
+    .pipe-tag {
+      font-size: 0.72rem;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(52, 211, 153, 0.14);
+      color: var(--emerald);
+      font-weight: 600;
+    }
+
+    /* Sections */
+    section { padding: 84px 0; }
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 38px;
+    }
+    .eyebrow {
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--cyan);
+      margin-bottom: 8px;
+    }
+    h2 { font-size: clamp(1.85rem, 3.4vw, 2.6rem); line-height: 1.12; }
+    .sec-sub { color: var(--muted); max-width: 520px; font-size: 1rem; }
+
+    /* Filter Tabs */
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tab {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+    .tab.active, .tab:hover {
+      color: #040711;
+      background: var(--cyan);
+      border-color: var(--cyan);
+    }
+
+    /* Capability Cards */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
     }
     .card {
+      padding: 28px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
       background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 20px;
+      backdrop-filter: blur(12px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
     }
-    .card h3 { font-size: 1.05rem; margin-bottom: 8px; }
-    .card p, .card li { color: var(--muted); font-size: 0.94rem; }
-    .card ul { padding-left: 18px; margin-top: 8px; }
-    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: var(--border-strong);
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.35);
+    }
+    .card.hidden { display: none; }
+    .card-top { display: flex; align-items: center; justify-content: space-between; }
+    .icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 13px;
+      display: grid;
+      place-items: center;
+      font-size: 1.3rem;
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.16), rgba(129, 140, 248, 0.16));
+      border: 1px solid rgba(56, 189, 248, 0.28);
+    }
+    .card h3 { font-size: 1.22rem; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.94rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; }
     .tag {
-      font-size: 12px;
-      padding: 4px 10px;
-      border-radius: 6px;
-      background: var(--surface-2);
-      color: var(--text);
+      font-size: 0.76rem;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.04);
       border: 1px solid var(--border);
+      color: #cbd5e1;
     }
-    .role-meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 8px; }
-    footer { padding: 32px 0 56px; color: var(--muted); font-size: 0.9rem; }
+
+    /* Interactive ROI Calculator */
+    .roi-box {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 28px;
+      padding: 34px;
+      border-radius: 24px;
+      border: 1px solid var(--border);
+      background: linear-gradient(145deg, rgba(15, 23, 42, 0.88), rgba(11, 16, 30, 0.95));
+    }
+    .slider-group { margin-bottom: 22px; }
+    .slider-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.92rem;
+      margin-bottom: 8px;
+    }
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--cyan);
+      cursor: pointer;
+    }
+    .roi-output {
+      display: grid;
+      gap: 14px;
+      align-content: center;
+    }
+    .roi-metric {
+      padding: 18px 20px;
+      border-radius: 16px;
+      background: rgba(56, 189, 248, 0.07);
+      border: 1px solid rgba(56, 189, 248, 0.24);
+    }
+    .roi-metric small { display: block; color: var(--muted); font-size: 0.8rem; }
+    .roi-metric strong { font-family: "Space Grotesk", sans-serif; font-size: 2rem; color: var(--emerald); }
+
+    /* Delivery Model */
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .step {
+      padding: 24px;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+    .step-num { font-size: 0.78rem; color: var(--cyan); font-weight: 600; margin-bottom: 10px; }
+    .step h3 { font-size: 1.08rem; margin-bottom: 8px; }
+    .step p { color: var(--muted); font-size: 0.9rem; }
+
+    /* Contact Section */
+    .contact-card {
+      padding: 46px;
+      border-radius: 26px;
+      border: 1px solid rgba(56, 189, 248, 0.32);
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.12), rgba(129, 140, 248, 0.12));
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 34px;
+      align-items: center;
+    }
+    .contact-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+    .contact-list { display: grid; gap: 12px; }
+    .contact-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 15px 18px;
+      border-radius: 15px;
+      background: rgba(5, 8, 17, 0.78);
+      border: 1px solid var(--border);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .contact-row:hover { transform: translateX(4px); border-color: var(--border-strong); }
+    .contact-row small { display: block; color: var(--muted); font-size: 0.75rem; }
+    .contact-row strong { font-size: 0.95rem; word-break: break-all; }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 200;
+      padding: 12px 18px;
+      border-radius: 12px;
+      background: #0f172a;
+      border: 1px solid rgba(52, 211, 153, 0.5);
+      color: var(--emerald);
+      font-size: 0.88rem;
+      font-weight: 600;
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: all 0.25s ease;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    /* Reveal */
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .reveal.in { opacity: 1; transform: translateY(0); }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0 48px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    .foot-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; }
+
+    @media (max-width: 980px) {
+      .hero-grid, .cards, .roi-box, .contact-card { grid-template-columns: 1fr; }
+      .steps { grid-template-columns: repeat(2, 1fr); }
+      .nav-links, .nav-actions .hide-sm { display: none; }
+      .burger { display: grid; place-items: center; }
+      .nav-links.open {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        top: 72px;
+        left: 0;
+        right: 0;
+        padding: 22px 24px;
+        background: rgba(5, 8, 17, 0.97);
+        border-bottom: 1px solid var(--border);
+        gap: 18px;
+      }
+      .contact-card, .roi-box { padding: 26px 20px; }
+    }
+    @media (max-width: 560px) {
+      .steps { grid-template-columns: 1fr; }
+      .kpis { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
-  <header>
-    <div class="wrap">
-      <div class="badge">Available for Freelance &amp; Advisory</div>
-      <h1>Shubham Sharma</h1>
-      <p class="subtitle">
-        Senior RPA Developer &amp; Intelligent Process Automation Lead with 8+ years of software engineering experience.
-        I build reliable enterprise bots, SAP &amp; legacy GUI automations, OCR pipelines, and LLM-assisted triage workflows.
-      </p>
-      <div class="cta-row">
-        <a class="btn primary" href="#contact">Hire for a Project</a>
-        <a class="btn" href="https://www.fiverr.com/" target="_blank" rel="noopener">Fiverr Profile</a>
-        <a class="btn" href="https://www.upwork.com/" target="_blank" rel="noopener">Upwork Profile</a>
-        <a class="btn" href="https://github.com/shubham12440" target="_blank" rel="noopener">GitHub</a>
+  <div class="grid-bg"></div>
+  <div class="spotlight"></div>
+
+  <header class="nav-wrap">
+    <div class="wrap nav">
+      <a class="brand" href="#">
+        <span class="brand-mark">SS</span>
+        <span>Shubham Sharma</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#capabilities">Capabilities</a>
+        <a href="#roi">ROI Estimator</a>
+        <a href="#delivery">Delivery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn sm primary hide-sm" href="mailto:shubham124440@gmail.com?subject=Automation%20Project%20Inquiry&body=Hi%20Shubham%2C%0A%0AI%27d%20like%20to%20discuss%20an%20automation%20project.%0A">Email Me</a>
+        <button class="burger" id="burger" aria-label="Toggle Menu">☰</button>
       </div>
     </div>
   </header>
 
   <main>
-    <section id="services">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="status-pill"><span class="dot-live"></span> Available for Freelance &amp; Advisory</div>
+          <h1>Enterprise bots &amp; AI workflows <span class="gradient-text">built to survive production.</span></h1>
+          <p class="hero-copy">
+            I’m <strong>Shubham Sharma</strong>—an independent RPA &amp; Intelligent Process Automation specialist with 8+ years of engineering experience.
+            I architect resilient bots, SAP &amp; desktop automations, OCR document pipelines, and structured LLM ticket triage.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn primary" href="mailto:shubham124440@gmail.com?subject=Freelance%20Automation%20Inquiry&body=Hi%20Shubham%2C%0A%0AProcess%20summary%3A%20%0ATarget%20tools%3A%20%0ATimeline%3A%20%0A">
+              ✉ Start a Project (Email)
+            </a>
+            <button class="btn" id="copyEmailBtn" type="button">Copy Email</button>
+            <a class="btn" href="https://www.linkedin.com/in/shubham12440" target="_blank" rel="noopener">LinkedIn ↗</a>
+          </div>
+          <div class="trust-strip">
+            <span><strong>A360</strong> Master Certified</span>
+            <span><strong>RE Framework</strong> &amp; SAP GUI</span>
+            <span><strong>Python + SQL</strong> + OCR</span>
+          </div>
+        </div>
+
+        <aside class="console-card">
+          <div class="console-bar">
+            <div class="lights"><i></i><i></i><i></i></div>
+            <span class="mono">automation-architecture.spec</span>
+          </div>
+          <div class="console-body">
+            <div class="kpis">
+              <div class="kpi">
+                <strong>8+ Yrs</strong>
+                <small>Engineering</small>
+              </div>
+              <div class="kpi">
+                <strong>24/7</strong>
+                <small>Bot Readiness</small>
+              </div>
+              <div class="kpi">
+                <strong>Zero</strong>
+                <small>Agency Overhead</small>
+              </div>
+            </div>
+            <div class="pipeline mono">
+              <div class="pipe-row">
+                <span>1. Ingest &amp; OCR Parse</span>
+                <span class="pipe-tag">Validated</span>
+              </div>
+              <div class="pipe-row">
+                <span>2. LLM Structured Triage</span>
+                <span class="pipe-tag">Schema-Locked</span>
+              </div>
+              <div class="pipe-row">
+                <span>3. ERP / SAP Bot Execution</span>
+                <span class="pipe-tag">Retry-Safe</span>
+              </div>
+              <div class="pipe-row">
+                <span>4. Audit Log &amp; Escalation</span>
+                <span class="pipe-tag">Human-in-Loop</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Capabilities -->
+    <section id="capabilities" class="reveal">
       <div class="wrap">
-        <h2>Freelance Services</h2>
-        <div class="grid">
-          <div class="card">
-            <h3>Automation Anywhere A360</h3>
-            <p>End-to-end bot architecture, exception handling, control room readiness, and migration support backed by Master certification.</p>
-            <div class="tags"><span class="tag">A360 Master</span><span class="tag">IQ/OCR</span></div>
+        <div class="sec-head">
+          <div>
+            <div class="eyebrow">Capabilities</div>
+            <h2>Specialized automation engagements</h2>
           </div>
-          <div class="card">
-            <h3>UiPath &amp; Enterprise GUI</h3>
-            <p>Production RE Framework implementations, attended/unattended bots, and resilient SAP &amp; desktop automations.</p>
-            <div class="tags"><span class="tag">RE Framework</span><span class="tag">SAP</span></div>
+          <div class="tabs" role="tablist" aria-label="Filter capabilities">
+            <button class="tab active" data-filter="all">All</button>
+            <button class="tab" data-filter="rpa">RPA &amp; ERP</button>
+            <button class="tab" data-filter="ai">Python &amp; AI</button>
+            <button class="tab" data-filter="ops">Rescue &amp; Scale</button>
           </div>
-          <div class="card">
-            <h3>Python, SQL &amp; AI Triage</h3>
-            <p>Data reconciliation scripts, Power Automate flows, and structured LLM ticket triage pipelines built for auditable ops.</p>
-            <div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Power Automate</span></div>
+        </div>
+
+        <div class="cards">
+          <article class="card" data-cat="rpa">
+            <div>
+              <div class="card-top"><div class="icon">⚡</div><span class="mono" style="font-size:0.75rem;color:var(--cyan);">A360 MASTER</span></div>
+              <h3 style="margin-top:16px;">Automation Anywhere A360</h3>
+              <p>End-to-end bot architecture, Control Room deployment readiness, modular task bots, and controlled legacy migrations.</p>
+            </div>
+            <div class="tags"><span class="tag">A360</span><span class="tag">Exception Handling</span><span class="tag">Migrations</span></div>
+          </article>
+
+          <article class="card" data-cat="rpa">
+            <div>
+              <div class="card-top"><div class="icon">🤖</div><span class="mono" style="font-size:0.75rem;color:var(--cyan);">ENTERPRISE GUI</span></div>
+              <h3 style="margin-top:16px;">UiPath &amp; SAP Automation</h3>
+              <p>Production RE Framework implementations, resilient selectors, SAP GUI scripting, and unattended queue orchestration.</p>
+            </div>
+            <div class="tags"><span class="tag">RE Framework</span><span class="tag">SAP GUI</span><span class="tag">Orchestrator</span></div>
+          </article>
+
+          <article class="card" data-cat="ai">
+            <div>
+              <div class="card-top"><div class="icon">🧠</div><span class="mono" style="font-size:0.75rem;color:var(--emerald);">APPLIED AI</span></div>
+              <h3 style="margin-top:16px;">Structured AI Ticket Triage</h3>
+              <p>LLM-assisted classification, routing, and extraction pipelines with strict schemas, confidence checks, and fallback queues.</p>
+            </div>
+            <div class="tags"><span class="tag">Python</span><span class="tag">Structured JSON</span><span class="tag">HITL</span></div>
+          </article>
+
+          <article class="card" data-cat="ai">
+            <div>
+              <div class="card-top"><div class="icon">📄</div><span class="mono" style="font-size:0.75rem;color:var(--emerald);">DATA + OCR</span></div>
+              <h3 style="margin-top:16px;">OCR &amp; SQL Reconciliation</h3>
+              <p>Automated document capture, SQL ledger checks, anomaly flags, and clean reporting tables for finance and ops teams.</p>
+            </div>
+            <div class="tags"><span class="tag">OCR</span><span class="tag">SQL</span><span class="tag">ETL</span></div>
+          </article>
+
+          <article class="card" data-cat="rpa">
+            <div>
+              <div class="card-top"><div class="icon">🔄</div><span class="mono" style="font-size:0.75rem;color:var(--cyan);">CLOUD FLOWS</span></div>
+              <h3 style="margin-top:16px;">Power Automate Ecosystem</h3>
+              <p>Hybrid cloud + desktop flows connecting approvals, SharePoint/Excel handoffs, APIs, and Teams/email alerts.</p>
+            </div>
+            <div class="tags"><span class="tag">Power Automate</span><span class="tag">APIs</span><span class="tag">Approvals</span></div>
+          </article>
+
+          <article class="card" data-cat="ops">
+            <div>
+              <div class="card-top"><div class="icon">🛡️</div><span class="mono" style="font-size:0.75rem;color:var(--indigo);">AUDIT &amp; FIX</span></div>
+              <h3 style="margin-top:16px;">Bot Rescue &amp; Hardening</h3>
+              <p>Root-cause debugging for flaky automations, credential hygiene, logging standards, and runbook documentation.</p>
+            </div>
+            <div class="tags"><span class="tag">Code Review</span><span class="tag">Stability</span><span class="tag">Runbooks</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive ROI Estimator -->
+    <section id="roi" class="reveal">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <div class="eyebrow">Value Estimator</div>
+            <h2>Preview your automation runway</h2>
+          </div>
+          <p class="sec-sub">Adjust weekly manual volume to estimate recoverable capacity before scoping a build.</p>
+        </div>
+
+        <div class="roi-box">
+          <div>
+            <div class="slider-group">
+              <div class="slider-label">
+                <span>Tasks / tickets per week</span>
+                <strong class="mono" id="tasksVal">450</strong>
+              </div>
+              <input type="range" id="tasksRange" min="50" max="2500" step="50" value="450" />
+            </div>
+            <div class="slider-group">
+              <div class="slider-label">
+                <span>Minutes spent per task</span>
+                <strong class="mono" id="minsVal">6 min</strong>
+              </div>
+              <input type="range" id="minsRange" min="1" max="30" step="1" value="6" />
+            </div>
+            <div class="slider-group" style="margin-bottom:0;">
+              <div class="slider-label">
+                <span>Expected automation coverage</span>
+                <strong class="mono" id="covVal">75%</strong>
+              </div>
+              <input type="range" id="covRange" min="30" max="95" step="5" value="75" />
+            </div>
+          </div>
+
+          <div class="roi-output">
+            <div class="roi-metric">
+              <small>Estimated Hours Saved / Month</small>
+              <strong id="hoursSaved">135 hrs</strong>
+            </div>
+            <div class="roi-metric" style="background:rgba(129,140,248,0.08);border-color:rgba(129,140,248,0.28);">
+              <small>Estimated Annual Capacity Returned</small>
+              <strong id="annualSaved" style="color:var(--cyan);">~40 FTE weeks</strong>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="experience">
+    <!-- Delivery Model -->
+    <section id="delivery" class="reveal">
       <div class="wrap">
-        <h2>Relevant Experience</h2>
-        <div class="grid">
-          <div class="card">
-            <h3>Associate Team Lead — RPA Development</h3>
-            <div class="role-meta">Bunge India Pvt. Ltd. · Enterprise RPA Delivery</div>
-            <ul>
-              <li>Led RPA development deliverables, code reviews, and production stability across business workflows.</li>
-              <li>Standardized reusable automation patterns, SQL validation checks, and OCR document handling.</li>
-            </ul>
+        <div class="sec-head">
+          <div>
+            <div class="eyebrow">Delivery Model</div>
+            <h2>Predictable execution, zero drama</h2>
           </div>
-          <div class="card">
-            <h3>AI &amp; Process Automation Lab</h3>
-            <div class="role-meta">ai-automation-lab · Applied Prototyping</div>
-            <ul>
-              <li>Built Python workflows using <code>google-genai</code> (<code>gemini-3.5-flash-lite</code>) for structured ticket triage.</li>
-              <li>Focused on deterministic schemas, fallback routing, and human-in-the-loop escalation.</li>
-            </ul>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div class="step-num mono">01 / SCOPE</div>
+            <h3>Workflow &amp; Edge Audit</h3>
+            <p>Clear inputs, exception taxonomy, security boundaries, and fixed milestones upfront.</p>
+          </div>
+          <div class="step">
+            <div class="step-num mono">02 / BUILD</div>
+            <h3>Modular Engineering</h3>
+            <p>Reusable components, structured logging, retries, and clean version control.</p>
+          </div>
+          <div class="step">
+            <div class="step-num mono">03 / VERIFY</div>
+            <h3>Adversarial QA</h3>
+            <p>Tested against malformed files, UI shifts, timeouts, and SQL reconciliation checks.</p>
+          </div>
+          <div class="step">
+            <div class="step-num mono">04 / HANDOVER</div>
+            <h3>Own With Confidence</h3>
+            <p>Recorded walkthroughs, runbooks, and post-launch stabilization support.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="stack">
+    <!-- Contact -->
+    <section id="contact" class="reveal">
       <div class="wrap">
-        <h2>Core Stack</h2>
-        <div class="tags">
-          <span class="tag">Automation Anywhere A360</span>
-          <span class="tag">UiPath (RE Framework)</span>
-          <span class="tag">SAP GUI Automation</span>
-          <span class="tag">Microsoft Power Automate</span>
-          <span class="tag">Python</span>
-          <span class="tag">SQL</span>
-          <span class="tag">OCR Pipelines</span>
-          <span class="tag">Structured LLM Triage</span>
-          <span class="tag">Git</span>
-        </div>
-      </div>
-    </section>
+        <div class="contact-card">
+          <div>
+            <div class="eyebrow">Direct Engagement</div>
+            <h2>Ready to automate your next bottleneck?</h2>
+            <p style="color:var(--muted);margin-top:12px;">
+              Click below to open your email client pre-addressed to me with a starter project brief.
+            </p>
+            <div class="contact-actions">
+              <a class="btn primary" href="mailto:shubham124440@gmail.com?subject=Freelance%20Automation%20Project%20Inquiry&body=Hi%20Shubham%2C%0A%0AI%27d%20like%20to%20discuss%20an%20automation%20project.%0A%0AWorkflow%3A%20%0ATools%3A%20%0ATimeline%3A%20%0A">
+                ✉ Open Email Box
+              </a>
+              <a class="btn" href="https://www.linkedin.com/in/shubham12440" target="_blank" rel="noopener">Connect on LinkedIn</a>
+            </div>
+          </div>
 
-    <section id="contact">
-      <div class="wrap">
-        <h2>Work With Me</h2>
-        <p class="subtitle" style="margin-bottom: 12px;">
-          Best fit for fixed-scope bot builds, legacy migration audits, RE Framework rescues, and Python/SQL automation retainers.
-        </p>
-        <p>
-          Reach out via <a href="https://www.fiverr.com/" target="_blank" rel="noopener">Fiverr</a>,
-          <a href="https://www.upwork.com/" target="_blank" rel="noopener">Upwork</a>, or open an issue/discussion on
-          <a href="https://github.com/shubham12440" target="_blank" rel="noopener">GitHub</a>.
-        </p>
+          <div class="contact-list">
+            <a class="contact-row" href="mailto:shubham124440@gmail.com?subject=Freelance%20Automation%20Project%20Inquiry">
+              <div><small>Email</small><strong>shubham124440@gmail.com</strong></div>
+              <span class="mono">MAIL ↗</span>
+            </a>
+            <a class="contact-row" href="tel:+91869986177">
+              <div><small>Phone / WhatsApp</small><strong>+91-869986177</strong></div>
+              <span class="mono">CALL ↗</span>
+            </a>
+            <a class="contact-row" href="https://www.linkedin.com/in/shubham12440" target="_blank" rel="noopener">
+              <div><small>LinkedIn</small><strong>linkedin.com/in/shubham12440</strong></div>
+              <span class="mono">VIEW ↗</span>
+            </a>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="wrap">
-      Shubham Sharma · Chandigarh, India · <a href="https://github.com/shubham12440">github.com/shubham12440</a>
+    <div class="wrap foot-inner">
+      <span>© 2026 Shubham Sharma · Independent RPA &amp; AI Automation</span>
+      <span class="mono"><a href="https://github.com/shubham12440" target="_blank" rel="noopener">github.com/shubham12440</a></span>
     </div>
   </footer>
+
+  <div class="toast" id="toast">Email copied to clipboard</div>
+
+  <script>
+    // Spotlight follows cursor
+    document.addEventListener("pointermove", (e) => {
+      document.documentElement.style.setProperty("--mouse-x", `${e.clientX}px`);
+      document.documentElement.style.setProperty("--mouse-y", `${e.clientY}px`);
+    });
+
+    // Mobile nav
+    const burger = document.getElementById("burger");
+    const navLinks = document.getElementById("navLinks");
+    burger?.addEventListener("click", () => navLinks.classList.toggle("open"));
+    navLinks?.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => navLinks.classList.remove("open")));
+
+    // Capability filter
+    const tabs = document.querySelectorAll(".tab");
+    const cards = document.querySelectorAll(".card");
+    tabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        tabs.forEach((t) => t.classList.remove("active"));
+        tab.classList.add("active");
+        const filter = tab.dataset.filter;
+        cards.forEach((card) => {
+          card.classList.toggle("hidden", filter !== "all" && card.dataset.cat !== filter);
+        });
+      });
+    });
+
+    // ROI calculator
+    const tasksRange = document.getElementById("tasksRange");
+    const minsRange = document.getElementById("minsRange");
+    const covRange = document.getElementById("covRange");
+    const updateROI = () => {
+      const tasks = Number(tasksRange.value);
+      const mins = Number(minsRange.value);
+      const cov = Number(covRange.value) / 100;
+      const weeklyHours = (tasks * mins / 60) * cov;
+      const monthlyHours = Math.round(weeklyHours * 4.33);
+      const fteWeeks = ((weeklyHours * 52) / 40).toFixed(1);
+
+      document.getElementById("tasksVal").textContent = tasks.toLocaleString();
+      document.getElementById("minsVal").textContent = `${mins} min`;
+      document.getElementById("covVal").textContent = `${Math.round(cov * 100)}%`;
+      document.getElementById("hoursSaved").textContent = `${monthlyHours.toLocaleString()} hrs`;
+      document.getElementById("annualSaved").textContent = `~${fteWeeks} FTE weeks`;
+    };
+    [tasksRange, minsRange, covRange].forEach((el) => el.addEventListener("input", updateROI));
+    updateROI();
+
+    // Copy email toast
+    const copyBtn = document.getElementById("copyEmailBtn");
+    const toast = document.getElementById("toast");
+    copyBtn?.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText("shubham124440@gmail.com");
+        toast.classList.add("show");
+        setTimeout(() => toast.classList.remove("show"), 2200);
+      } catch {
+        window.location.href = "mailto:shubham124440@gmail.com";
+      }
+    });
+
+    // Scroll reveal
+    const observer = new IntersectionObserver(
+      (entries) => entries.forEach((e) => e.isIntersecting && e.target.classList.add("in")),
+      { threshold: 0.12 }
+    );
+    document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+  </script>
 </body>
 </html>
