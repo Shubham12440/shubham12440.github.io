@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shubham Sharma — Business Automation Specialist</title>
-  <meta name="description" content="I help businesses save hours every week by automating repetitive computer work—invoices, Excel reports, emails, data entry, approvals, and AI sorting." />
+  <title>Shubham Sharma — Business &amp; AI Automation Specialist</title>
+  <meta name="description" content="Independent automation specialist. Saving businesses hours with Automation Anywhere A360, SAP GUI Automation, Microsoft Power Automate, Python, SQL, OCR, and Structured LLM Ticket Triage." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
       --bg: #060913;
@@ -65,6 +65,7 @@
 
     a { color: inherit; text-decoration: none; }
     button { font-family: inherit; cursor: pointer; }
+    .mono { font-family: "JetBrains Mono", monospace; }
     .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
     h1, h2, h3 { font-family: "Space Grotesk", sans-serif; letter-spacing: -0.025em; }
 
@@ -188,12 +189,12 @@
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
-    .hero-copy { font-size: 1.12rem; color: var(--muted); max-width: 570px; margin-bottom: 28px; }
+    .hero-copy { font-size: 1.1rem; color: var(--muted); max-width: 570px; margin-bottom: 28px; }
     .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
     .trust { display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: 0.88rem; color: var(--dim); }
     .trust strong { color: var(--text); }
 
-    /* Hero Visual: Simple Before/After */
+    /* Hero Before/After Card */
     .story-card {
       border-radius: var(--radius);
       border: 1px solid var(--border);
@@ -209,34 +210,15 @@
       color: var(--cyan);
       margin-bottom: 16px;
     }
-    .compare {
-      display: grid;
-      gap: 12px;
-    }
-    .c-box {
-      padding: 16px;
-      border-radius: 15px;
-      border: 1px solid var(--border);
-      font-size: 0.92rem;
-    }
+    .compare { display: grid; gap: 12px; }
+    .c-box { padding: 16px; border-radius: 15px; border: 1px solid var(--border); font-size: 0.92rem; }
     .c-box.before { background: rgba(251, 113, 133, 0.07); border-color: rgba(251, 113, 133, 0.25); }
     .c-box.after { background: rgba(52, 211, 153, 0.08); border-color: rgba(52, 211, 153, 0.28); }
-    .c-title {
-      font-weight: 700;
-      font-size: 0.82rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      margin-bottom: 6px;
-    }
+    .c-title { font-weight: 700; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 6px; }
     .before .c-title { color: var(--rose); }
     .after .c-title { color: var(--emerald); }
     .c-box p { color: #dbe6f5; }
-    .mini-stats {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-      margin-top: 16px;
-    }
+    .mini-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
     .m-stat {
       padding: 12px;
       border-radius: 13px;
@@ -262,11 +244,7 @@
     .sec-head p { color: var(--muted); font-size: 1.03rem; }
 
     /* What Can I Automate Grid */
-    .auto-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-    }
+    .auto-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
     .auto-card {
       padding: 26px;
       border-radius: var(--radius);
@@ -276,7 +254,7 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 16px;
+      gap: 14px;
       transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
     }
     .auto-card:hover {
@@ -296,16 +274,37 @@
       margin-bottom: 14px;
     }
     .auto-card h3 { font-size: 1.2rem; margin-bottom: 8px; }
-    .auto-card p { color: var(--muted); font-size: 0.95rem; }
+    .auto-card p { color: var(--muted); font-size: 0.94rem; }
     .outcome {
-      font-size: 0.85rem;
-      padding: 10px 12px;
-      border-radius: 12px;
+      font-size: 0.84rem;
+      padding: 9px 12px;
+      border-radius: 11px;
       background: rgba(52, 211, 153, 0.08);
       border: 1px solid rgba(52, 211, 153, 0.22);
       color: #a7f3d0;
     }
     .outcome strong { color: var(--emerald); }
+    .tech-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
+    .chip {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.71rem;
+      padding: 4px 8px;
+      border-radius: 6px;
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.22);
+      color: #bae6fd;
+    }
+
+    /* Technical Stack Grid */
+    .stack-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .stack-card {
+      padding: 22px;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+    .stack-card h3 { font-size: 1.02rem; margin-bottom: 12px; color: var(--cyan); }
+    .stack-card ul { list-style: none; display: grid; gap: 7px; font-size: 0.88rem; color: #dbe6f5; }
 
     /* ROI Calculator */
     .roi-box {
@@ -331,31 +330,11 @@
     .roi-metric strong { font-family: "Space Grotesk", sans-serif; font-size: 2.1rem; color: var(--emerald); }
 
     /* Simple 3-Step */
-    .steps {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-    }
-    .step {
-      padding: 26px;
-      border-radius: 20px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-    }
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .step { padding: 26px; border-radius: 20px; border: 1px solid var(--border); background: var(--surface); }
     .step-num { font-size: 0.82rem; font-weight: 700; color: var(--cyan); margin-bottom: 10px; }
     .step h3 { font-size: 1.15rem; margin-bottom: 8px; }
     .step p { color: var(--muted); font-size: 0.94rem; }
-
-    /* Tools */
-    .tags { display: flex; flex-wrap: wrap; gap: 10px; }
-    .tag {
-      font-size: 0.88rem;
-      padding: 8px 15px;
-      border-radius: 999px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      color: #dbe6f5;
-    }
 
     /* Contact */
     .contact-card {
@@ -416,7 +395,7 @@
     .foot-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
 
     @media (max-width: 960px) {
-      .hero-grid, .auto-grid, .roi-box, .steps, .contact-card { grid-template-columns: 1fr; }
+      .hero-grid, .auto-grid, .stack-grid, .roi-box, .steps, .contact-card { grid-template-columns: 1fr; }
       .nav-links, .nav .hide-sm { display: none; }
       .burger { display: grid; place-items: center; }
       .nav-links.open {
@@ -447,8 +426,8 @@
       </a>
       <nav class="nav-links" id="navLinks">
         <a href="#automate">What I Automate</a>
+        <a href="#stack">Tech Stack</a>
         <a href="#roi">Time Saved</a>
-        <a href="#how">How It Works</a>
         <a href="#contact">Contact</a>
       </nav>
       <div style="display:flex;align-items:center;gap:10px;">
@@ -464,9 +443,9 @@
       <div class="wrap hero-grid">
         <div>
           <div class="pill"><span class="dot-live"></span> Available for Freelance Projects</div>
-          <h1>Stop doing boring, repetitive work. <span class="grad">Let smart bots handle it.</span></h1>
+          <h1>Stop doing boring, repetitive work. <span class="grad">Let smart bots &amp; AI handle it.</span></h1>
           <p class="hero-copy">
-            I’m <strong>Shubham Sharma</strong>. If your team spends hours every week copy-pasting data, reading PDFs, updating Excel sheets, or replying to the same emails—I build reliable software helpers that do it automatically, fast, and without mistakes.
+            I’m <strong>Shubham Sharma</strong>—an independent RPA &amp; Intelligent Process Automation specialist with 8+ years of experience. Whether it’s PDFs, Excel reports, SAP tasks, or AI email sorting, I build reliable automations that save your team hours every week.
           </p>
           <div class="hero-ctas">
             <a class="btn primary" href="mailto:shubham124440@gmail.com?subject=I%20Want%20to%20Automate%20a%20Task&body=Hi%20Shubham%2C%0A%0AHere%20is%20the%20repetitive%20task%20I%27d%20like%20to%20automate%3A%0A">
@@ -476,9 +455,9 @@
             <a class="btn" href="https://www.linkedin.com/in/shubham12440" target="_blank" rel="noopener">LinkedIn ↗</a>
           </div>
           <div class="trust">
-            <span><strong>8+ Years</strong> Experience</span>
-            <span><strong>Automation Anywhere A360</strong> Master</span>
-            <span><strong>Plain-English</strong> Handover</span>
+            <span><strong>A360</strong> Master Certified</span>
+            <span><strong>SAP</strong> &amp; Web Automation</span>
+            <span><strong>Python + SQL + LLM</strong> Triage</span>
           </div>
         </div>
 
@@ -487,11 +466,11 @@
           <div class="compare">
             <div class="c-box before">
               <div class="c-title">Before Automation</div>
-              <p>A team member opens 50 emails, downloads PDF invoices, types numbers into Excel, and sends reminders—taking <strong>3 hours every day</strong>.</p>
+              <p>A team member opens 50 emails, downloads PDF invoices, types numbers into Excel or SAP, and sends reminders—taking <strong>3 hours every day</strong>.</p>
             </div>
             <div class="c-box after">
               <div class="c-title">After Automation</div>
-              <p>A bot reads every email and PDF automatically, updates your spreadsheet cleanly, and alerts you only if something looks wrong—in <strong>under 2 minutes</strong>.</p>
+              <p>A bot + LLM reads every email and PDF, updates your spreadsheet or SAP cleanly, and flags exceptions only—in <strong>under 2 minutes</strong>.</p>
             </div>
           </div>
           <div class="mini-stats">
@@ -514,7 +493,7 @@
         <div class="sec-head">
           <div class="eyebrow">What Can I Automate?</div>
           <h2>Everyday business tasks I take off your plate</h2>
-          <p>You don’t need to know any tech terms. If a task follows rules and happens on a computer, I can likely automate it.</p>
+          <p>Easy to understand for business owners—engineered with proven enterprise tools under the hood.</p>
         </div>
 
         <div class="auto-grid">
@@ -522,55 +501,134 @@
             <div>
               <div class="icon">🧾</div>
               <h3>Invoices, Bills &amp; PDFs</h3>
-              <p>Automatically read details from PDF invoices, receipts, or forms and type them straight into your spreadsheet, database, or accounting tool.</p>
+              <p>Automatically extract details from PDF invoices, receipts, or forms and enter them straight into Excel, SQL databases, or accounting tools.</p>
             </div>
-            <div class="outcome"><strong>Result:</strong> Hours of manual typing done in minutes.</div>
+            <div>
+              <div class="outcome"><strong>Result:</strong> Hours of manual typing done in minutes.</div>
+              <div class="tech-row" style="margin-top:10px;">
+                <span class="chip">OCR</span><span class="chip">Python</span><span class="chip">SQL</span>
+              </div>
+            </div>
           </article>
 
           <article class="auto-card">
             <div>
               <div class="icon">📊</div>
               <h3>Excel Sheets &amp; Daily Reports</h3>
-              <p>Combine multiple Excel files, clean messy rows, check for mismatches, and email out finished daily or weekly summary reports automatically.</p>
+              <p>Combine multiple Excel files, clean messy rows, run SQL reconciliation checks, and automatically email finished daily or weekly summaries.</p>
             </div>
-            <div class="outcome"><strong>Result:</strong> Ready-to-read reports every morning.</div>
+            <div>
+              <div class="outcome"><strong>Result:</strong> Ready-to-read reports every morning.</div>
+              <div class="tech-row" style="margin-top:10px;">
+                <span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Power Automate</span>
+              </div>
+            </div>
           </article>
 
           <article class="auto-card">
             <div>
-              <div class="icon">📧</div>
-              <h3>Emails &amp; Customer Requests</h3>
-              <p>Sort incoming emails and support tickets automatically using smart AI, label urgent ones, draft replies, or send them to the right team member.</p>
+              <div class="icon">🧠</div>
+              <h3>Smart AI Email &amp; Ticket Sorting</h3>
+              <p>Read incoming emails and support tickets using LLMs, classify urgency, extract key fields into structured JSON, and route them to the right team.</p>
             </div>
-            <div class="outcome"><strong>Result:</strong> Faster responses, zero missed messages.</div>
+            <div>
+              <div class="outcome"><strong>Result:</strong> Faster responses, zero missed requests.</div>
+              <div class="tech-row" style="margin-top:10px;">
+                <span class="chip">LLM Triage</span><span class="chip">google-genai</span><span class="chip">REST APIs</span>
+              </div>
+            </div>
           </article>
 
           <article class="auto-card">
             <div>
               <div class="icon">🔄</div>
-              <h3>Copy-Pasting Between Apps</h3>
-              <p>Move customer details, orders, or updates between websites, Google Sheets, SharePoint, SAP, and internal tools without human copy-pasting.</p>
+              <h3>SAP &amp; App-to-App Data Entry</h3>
+              <p>Move customer details, orders, or updates across websites, SAP GUI, SharePoint, and internal systems without human copy-pasting.</p>
             </div>
-            <div class="outcome"><strong>Result:</strong> Accurate data everywhere, automatically.</div>
+            <div>
+              <div class="outcome"><strong>Result:</strong> Accurate data everywhere, automatically.</div>
+              <div class="tech-row" style="margin-top:10px;">
+                <span class="chip">SAP GUI</span><span class="chip">A360</span><span class="chip">Web Bots</span>
+              </div>
+            </div>
           </article>
 
           <article class="auto-card">
             <div>
               <div class="icon">✅</div>
               <h3>Approvals &amp; Follow-Ups</h3>
-              <p>Trigger automatic approval requests, update trackers once approved, and send polite reminder messages so tasks never get stuck.</p>
+              <p>Trigger automatic approval flows, update trackers once approved, and send timely reminders so nothing gets stuck in someone’s inbox.</p>
             </div>
-            <div class="outcome"><strong>Result:</strong> Fewer bottlenecks and follow-up calls.</div>
+            <div>
+              <div class="outcome"><strong>Result:</strong> Fewer bottlenecks and follow-up calls.</div>
+              <div class="tech-row" style="margin-top:10px;">
+                <span class="chip">Power Automate</span><span class="chip">SharePoint</span><span class="chip">Teams</span>
+              </div>
+            </div>
           </article>
 
           <article class="auto-card">
             <div>
               <div class="icon">🛠️</div>
               <h3>Fix Slow or Broken Bots</h3>
-              <p>Already have an automation that keeps failing or breaking? I find the root cause, make it reliable, and write clear guides so your team can run it.</p>
+              <p>Already have an Automation Anywhere or Python workflow that keeps failing? I debug root causes, add retry logic, and document everything clearly.</p>
             </div>
-            <div class="outcome"><strong>Result:</strong> Peace of mind and fewer firefights.</div>
+            <div>
+              <div class="outcome"><strong>Result:</strong> Stable production runs and peace of mind.</div>
+              <div class="tech-row" style="margin-top:10px;">
+                <span class="chip">A360 Master</span><span class="chip">Audit</span><span class="chip">Runbooks</span>
+              </div>
+            </div>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Stack -->
+    <section id="stack" class="reveal" style="padding-top: 20px;">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="eyebrow">Technical Stack</div>
+          <h2>What powers the automations behind the scenes</h2>
+          <p>Built with enterprise-grade RPA, ERP scripting, data engineering, and modern AI pipelines.</p>
+        </div>
+        <div class="stack-grid">
+          <div class="stack-card">
+            <h3>RPA &amp; Enterprise</h3>
+            <ul>
+              <li>• Automation Anywhere A360 (Master)</li>
+              <li>• SAP GUI Scripting</li>
+              <li>• Microsoft Power Automate</li>
+              <li>• Control Room &amp; Bot Migrations</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <h3>AI &amp; LLM Workflows</h3>
+            <ul>
+              <li>• Structured LLM Ticket Triage</li>
+              <li>• google-genai SDK (Gemini)</li>
+              <li>• Schema-Locked JSON Output</li>
+              <li>• Human-in-the-Loop Escalation</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <h3>Code &amp; Data</h3>
+            <ul>
+              <li>• Python Automation Scripts</li>
+              <li>• SQL Validation &amp; Reconciliation</li>
+              <li>• OCR Document Pipelines</li>
+              <li>• REST API Integrations</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <h3>Reliability</h3>
+            <ul>
+              <li>• Exception Handling &amp; Retries</li>
+              <li>• Secure Credential Hygiene</li>
+              <li>• Audit Logging &amp; Alerts</li>
+              <li>• Git &amp; Clean Runbooks</li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
@@ -634,37 +692,18 @@
           <div class="step">
             <div class="step-num">STEP 1</div>
             <h3>Show me the task</h3>
-            <p>Send a quick email or walk me through what your team currently clicks, copies, or checks. No fancy technical document needed.</p>
+            <p>Send a quick email or walk me through what your team clicks, copies, or checks. No fancy technical spec needed.</p>
           </div>
           <div class="step">
             <div class="step-num">STEP 2</div>
             <h3>I build &amp; test it</h3>
-            <p>I create the automation, test it on real examples, and add safety checks so it handles surprises smoothly without breaking.</p>
+            <p>I engineer the bot, script, or AI pipeline, test it on real edge cases, and add logging and retries for reliability.</p>
           </div>
           <div class="step">
             <div class="step-num">STEP 3</div>
             <h3>You save time daily</h3>
-            <p>You get a clean handover video and easy guide so you and your team can run it confidently—with support whenever you need it.</p>
+            <p>You receive a clear handover walkthrough and runbook so your team can own and run it confidently.</p>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Tools -->
-    <section style="padding-top: 20px;" class="reveal">
-      <div class="wrap">
-        <div class="sec-head" style="margin-bottom: 22px;">
-          <div class="eyebrow">Powered By</div>
-          <h2>Trusted tools behind the scenes</h2>
-        </div>
-        <div class="tags">
-          <span class="tag">Automation Anywhere A360 (Master Certified)</span>
-          <span class="tag">Microsoft Power Automate</span>
-          <span class="tag">Python</span>
-          <span class="tag">SQL &amp; Data Checks</span>
-          <span class="tag">PDF / OCR Reading</span>
-          <span class="tag">Smart AI Sorting &amp; Triage</span>
-          <span class="tag">SAP &amp; Web Automation</span>
         </div>
       </div>
     </section>
@@ -708,8 +747,8 @@
 
   <footer>
     <div class="wrap foot-inner">
-      <span>© 2026 Shubham Sharma · Business Automation Specialist</span>
-      <span><a href="https://github.com/shubham12440" target="_blank" rel="noopener">github.com/shubham12440</a></span>
+      <span>© 2026 Shubham Sharma · Independent RPA &amp; AI Automation Specialist</span>
+      <span class="mono"><a href="https://github.com/shubham12440" target="_blank" rel="noopener">github.com/shubham12440</a></span>
     </div>
   </footer>
 
